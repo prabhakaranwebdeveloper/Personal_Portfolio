@@ -1,14 +1,5 @@
 const experiences = [
   {
-    period: "Jan 2026 — Present",
-    role: "Fullstack Developer Intern",
-    company: "Hubino, Coimbatore",
-    description:
-      "Working as a Fullstack Developer Intern, contributing to both frontend and backend development. Building responsive user interfaces using React.js and developing API integrations while improving overall application performance and user experience.",
-    technologies: ["React", "Next.js", "JavaScript", "Tailwind CSS","Node.js","Mysql"],
-    current: true,
-  },
-  {
     period: "Sep 2024 — Jan 2026",
     role: "React Developer",
     company: "FullstackIO Technologies, Chennai",

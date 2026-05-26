@@ -77,6 +77,8 @@ export const Hero = () => {
               </p>
             </div>
 
+        
+
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
              
@@ -144,7 +146,7 @@ export const Hero = () => {
                       style={{ backgroundColor: "var(--color-status)" }}
                     />
                     <span className="text-sm font-medium">
-                      Frontend Developer • React Specialist
+                      Available for work
                     </span>
                   </div>
                 </div>
