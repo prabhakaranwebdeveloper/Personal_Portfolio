@@ -83,7 +83,7 @@ export const Hero = () => {
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
              
               <a
-                href="/Prabhakaran_FrontendDeveloper.pdf"
+                href="/Prabhakaran_ReactDeveloper.pdf"
                 download="Prabhakaran_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
